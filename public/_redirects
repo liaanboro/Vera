@@ -1,0 +1,4 @@
+/cf-api/* https://api.cloudflare.com/:splat 200
+/runway-api/* https://api.kie.ai/:splat 200
+/elevenlabs-api/* https://api.elevenlabs.io/:splat 200
+/* /index.html 200
